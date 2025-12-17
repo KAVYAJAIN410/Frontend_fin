@@ -1,0 +1,2 @@
+### Finvest analysis
+A comprehensive financial analysis tool that provides automated insights for stocks by analyzing multiple data sources including financial statements, earnings call transcripts, and recent news articles.
